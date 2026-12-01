@@ -1,0 +1,328 @@
+{
+  "peers": {
+    "1": [
+      "127.0.0.1",
+      57448
+    ],
+    "2": [
+      "127.0.0.1",
+      57449
+    ],
+    "3": [
+      "127.0.0.1",
+      57450
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "n128_rep1",
+      "elements": 128,
+      "repetition": 1,
+      "shape": [
+        128,
+        3
+      ],
+      "rows": 128,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n128_rep1",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n128_rep1",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n128_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n128_rep1",
+      "opm_preprocessing_seconds": 0.011924099992029369
+    },
+    {
+      "case_id": "n128_rep2",
+      "elements": 128,
+      "repetition": 2,
+      "shape": [
+        128,
+        3
+      ],
+      "rows": 128,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n128_rep2",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n128_rep2",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n128_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n128_rep2",
+      "opm_preprocessing_seconds": 0.012253499997314066
+    },
+    {
+      "case_id": "n128_rep3",
+      "elements": 128,
+      "repetition": 3,
+      "shape": [
+        128,
+        3
+      ],
+      "rows": 128,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n128_rep3",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n128_rep3",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n128_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n128_rep3",
+      "opm_preprocessing_seconds": 0.010882599977776408
+    },
+    {
+      "case_id": "n128_rep4",
+      "elements": 128,
+      "repetition": 4,
+      "shape": [
+        128,
+        3
+      ],
+      "rows": 128,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n128_rep4",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n128_rep4",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n128_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n128_rep4",
+      "opm_preprocessing_seconds": 0.009345100028440356
+    },
+    {
+      "case_id": "n128_rep5",
+      "elements": 128,
+      "repetition": 5,
+      "shape": [
+        128,
+        3
+      ],
+      "rows": 128,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n128_rep5",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n128_rep5",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n128_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n128_rep5",
+      "opm_preprocessing_seconds": 0.00950889999512583
+    },
+    {
+      "case_id": "n256_rep1",
+      "elements": 256,
+      "repetition": 1,
+      "shape": [
+        256,
+        3
+      ],
+      "rows": 256,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n256_rep1",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n256_rep1",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n256_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n256_rep1",
+      "opm_preprocessing_seconds": 0.012311700033023953
+    },
+    {
+      "case_id": "n256_rep2",
+      "elements": 256,
+      "repetition": 2,
+      "shape": [
+        256,
+        3
+      ],
+      "rows": 256,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n256_rep2",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n256_rep2",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n256_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n256_rep2",
+      "opm_preprocessing_seconds": 0.018989100004546344
+    },
+    {
+      "case_id": "n256_rep3",
+      "elements": 256,
+      "repetition": 3,
+      "shape": [
+        256,
+        3
+      ],
+      "rows": 256,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n256_rep3",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n256_rep3",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n256_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n256_rep3",
+      "opm_preprocessing_seconds": 0.015905899985227734
+    },
+    {
+      "case_id": "n256_rep4",
+      "elements": 256,
+      "repetition": 4,
+      "shape": [
+        256,
+        3
+      ],
+      "rows": 256,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n256_rep4",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n256_rep4",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n256_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n256_rep4",
+      "opm_preprocessing_seconds": 0.018069599987939
+    },
+    {
+      "case_id": "n256_rep5",
+      "elements": 256,
+      "repetition": 5,
+      "shape": [
+        256,
+        3
+      ],
+      "rows": 256,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n256_rep5",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n256_rep5",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n256_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n256_rep5",
+      "opm_preprocessing_seconds": 0.01674039999488741
+    },
+    {
+      "case_id": "n512_rep1",
+      "elements": 512,
+      "repetition": 1,
+      "shape": [
+        512,
+        3
+      ],
+      "rows": 512,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n512_rep1",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n512_rep1",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n512_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n512_rep1",
+      "opm_preprocessing_seconds": 0.048662399989552796
+    },
+    {
+      "case_id": "n512_rep2",
+      "elements": 512,
+      "repetition": 2,
+      "shape": [
+        512,
+        3
+      ],
+      "rows": 512,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n512_rep2",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n512_rep2",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n512_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n512_rep2",
+      "opm_preprocessing_seconds": 0.05544299999019131
+    },
+    {
+      "case_id": "n512_rep3",
+      "elements": 512,
+      "repetition": 3,
+      "shape": [
+        512,
+        3
+      ],
+      "rows": 512,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n512_rep3",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n512_rep3",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n512_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n512_rep3",
+      "opm_preprocessing_seconds": 0.06750150001607835
+    },
+    {
+      "case_id": "n512_rep4",
+      "elements": 512,
+      "repetition": 4,
+      "shape": [
+        512,
+        3
+      ],
+      "rows": 512,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n512_rep4",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n512_rep4",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n512_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n512_rep4",
+      "opm_preprocessing_seconds": 0.05056110001169145
+    },
+    {
+      "case_id": "n512_rep5",
+      "elements": 512,
+      "repetition": 5,
+      "shape": [
+        512,
+        3
+      ],
+      "rows": 512,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n512_rep5",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n512_rep5",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n512_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n512_rep5",
+      "opm_preprocessing_seconds": 0.05968459998257458
+    },
+    {
+      "case_id": "n1024_rep1",
+      "elements": 1024,
+      "repetition": 1,
+      "shape": [
+        1024,
+        3
+      ],
+      "rows": 1024,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n1024_rep1",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n1024_rep1",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n1024_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n1024_rep1",
+      "opm_preprocessing_seconds": 0.20482250000350177
+    },
+    {
+      "case_id": "n1024_rep2",
+      "elements": 1024,
+      "repetition": 2,
+      "shape": [
+        1024,
+        3
+      ],
+      "rows": 1024,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n1024_rep2",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n1024_rep2",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n1024_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n1024_rep2",
+      "opm_preprocessing_seconds": 0.19583099998999387
+    },
+    {
+      "case_id": "n1024_rep3",
+      "elements": 1024,
+      "repetition": 3,
+      "shape": [
+        1024,
+        3
+      ],
+      "rows": 1024,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n1024_rep3",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n1024_rep3",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n1024_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n1024_rep3",
+      "opm_preprocessing_seconds": 0.18910239997785538
+    },
+    {
+      "case_id": "n1024_rep4",
+      "elements": 1024,
+      "repetition": 4,
+      "shape": [
+        1024,
+        3
+      ],
+      "rows": 1024,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n1024_rep4",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n1024_rep4",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n1024_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n1024_rep4",
+      "opm_preprocessing_seconds": 0.18322180001996458
+    },
+    {
+      "case_id": "n1024_rep5",
+      "elements": 1024,
+      "repetition": 5,
+      "shape": [
+        1024,
+        3
+      ],
+      "rows": 1024,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\inputs\\n1024_rep5",
+      "additive_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\additive_inputs\\n1024_rep5",
+      "opm_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\opm_preprocessing\\n1024_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_outputs\\n1024_rep5",
+      "opm_preprocessing_seconds": 0.20319969998672605
+    }
+  ],
+  "report_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\compare_20261201_095923_211142\\party_reports",
+  "max_degree": 32,
+  "node_fraction": 0.2,
+  "mode": "compare3",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "logical_cpus": 12,
+    "python": "3.12.10"
+  }
+}

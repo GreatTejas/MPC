@@ -9,6 +9,8 @@ from pathlib import Path
 import numpy as np
 
 from .metrics import Metrics
+from .opm_preprocessing import load_additive, load_opm
+from .opm_shuffle import shuffle3_party
 from .protocols import (
     establish_pair_seeds,
     shuffle_three_round,
@@ -86,6 +88,34 @@ def run(party: int, manifest_path: Path) -> None:
                 f"PARTY {party}: {case_id} {label} complete; "
                 f"sent {result.messages} protocol messages / {result.payload_bytes} payload bytes; "
                 f"compute {result.compute_seconds:.3f}s.",
+                flush=True,
+            )
+        if manifest.get("mode") == "compare3":
+            pre_start = time.perf_counter()
+            additive = load_additive(Path(case["additive_dir"]) / f"party{party}.npz", party)
+            local_opm = load_opm(Path(case["opm_dir"]) / f"party{party}.npz", party)
+            opm_load_seconds = time.perf_counter() - pre_start
+            before = metrics.snapshot()
+            result = shuffle3_party(party, additive, local_opm, mesh, case_id)
+            synchronization_barrier(party, mesh, 9004 + case_index * 10)
+            output_dir = Path(case["output_dir"]) / "shuffle_opm3"
+            _save_shares(output_dir, party, additive)
+            after = metrics.snapshot()
+            case_report["protocols"]["shuffle_opm3"] = {
+                "rounds": result.rounds,
+                "messages_sent": result.messages_sent,
+                "payload_bytes_sent": result.payload_bytes_sent,
+                "compute_seconds": result.cpu_seconds,
+                "end_to_end_seconds": result.online_seconds,
+                "profile": result.profile,
+                "communication": _delta(after, before),
+                "opm_loading_seconds": opm_load_seconds,
+                "opm_preprocessing_seconds": case["opm_preprocessing_seconds"],
+            }
+            print(
+                f"PARTY {party}: {case_id} shuffle_opm3 complete; "
+                f"sent {result.messages_sent} protocol messages / {result.payload_bytes_sent} payload bytes; "
+                f"online {result.online_seconds:.3f}s.",
                 flush=True,
             )
         report["cases"].append(case_report)
