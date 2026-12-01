@@ -1,0 +1,223 @@
+{
+  "peers": {
+    "1": [
+      "127.0.0.1",
+      57906
+    ],
+    "2": [
+      "127.0.0.1",
+      57907
+    ],
+    "3": [
+      "127.0.0.1",
+      57908
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "n10000_rep1",
+      "elements": 10000,
+      "repetition": 1,
+      "shape": [
+        10000,
+        3
+      ],
+      "rows": 10000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n10000_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n10000_rep1",
+      "seed": 20261131
+    },
+    {
+      "case_id": "n10000_rep2",
+      "elements": 10000,
+      "repetition": 2,
+      "shape": [
+        10000,
+        3
+      ],
+      "rows": 10000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n10000_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n10000_rep2",
+      "seed": 20261132
+    },
+    {
+      "case_id": "n10000_rep3",
+      "elements": 10000,
+      "repetition": 3,
+      "shape": [
+        10000,
+        3
+      ],
+      "rows": 10000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n10000_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n10000_rep3",
+      "seed": 20261133
+    },
+    {
+      "case_id": "n10000_rep4",
+      "elements": 10000,
+      "repetition": 4,
+      "shape": [
+        10000,
+        3
+      ],
+      "rows": 10000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n10000_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n10000_rep4",
+      "seed": 20261134
+    },
+    {
+      "case_id": "n10000_rep5",
+      "elements": 10000,
+      "repetition": 5,
+      "shape": [
+        10000,
+        3
+      ],
+      "rows": 10000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n10000_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n10000_rep5",
+      "seed": 20261135
+    },
+    {
+      "case_id": "n25000_rep1",
+      "elements": 25000,
+      "repetition": 1,
+      "shape": [
+        25000,
+        3
+      ],
+      "rows": 25000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n25000_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n25000_rep1",
+      "seed": 20261136
+    },
+    {
+      "case_id": "n25000_rep2",
+      "elements": 25000,
+      "repetition": 2,
+      "shape": [
+        25000,
+        3
+      ],
+      "rows": 25000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n25000_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n25000_rep2",
+      "seed": 20261137
+    },
+    {
+      "case_id": "n25000_rep3",
+      "elements": 25000,
+      "repetition": 3,
+      "shape": [
+        25000,
+        3
+      ],
+      "rows": 25000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n25000_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n25000_rep3",
+      "seed": 20261138
+    },
+    {
+      "case_id": "n25000_rep4",
+      "elements": 25000,
+      "repetition": 4,
+      "shape": [
+        25000,
+        3
+      ],
+      "rows": 25000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n25000_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n25000_rep4",
+      "seed": 20261139
+    },
+    {
+      "case_id": "n25000_rep5",
+      "elements": 25000,
+      "repetition": 5,
+      "shape": [
+        25000,
+        3
+      ],
+      "rows": 25000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n25000_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n25000_rep5",
+      "seed": 20261140
+    },
+    {
+      "case_id": "n50000_rep1",
+      "elements": 50000,
+      "repetition": 1,
+      "shape": [
+        50000,
+        3
+      ],
+      "rows": 50000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n50000_rep1",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n50000_rep1",
+      "seed": 20261141
+    },
+    {
+      "case_id": "n50000_rep2",
+      "elements": 50000,
+      "repetition": 2,
+      "shape": [
+        50000,
+        3
+      ],
+      "rows": 50000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n50000_rep2",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n50000_rep2",
+      "seed": 20261142
+    },
+    {
+      "case_id": "n50000_rep3",
+      "elements": 50000,
+      "repetition": 3,
+      "shape": [
+        50000,
+        3
+      ],
+      "rows": 50000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n50000_rep3",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n50000_rep3",
+      "seed": 20261143
+    },
+    {
+      "case_id": "n50000_rep4",
+      "elements": 50000,
+      "repetition": 4,
+      "shape": [
+        50000,
+        3
+      ],
+      "rows": 50000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n50000_rep4",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n50000_rep4",
+      "seed": 20261144
+    },
+    {
+      "case_id": "n50000_rep5",
+      "elements": 50000,
+      "repetition": 5,
+      "shape": [
+        50000,
+        3
+      ],
+      "rows": 50000,
+      "input_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\inputs\\n50000_rep5",
+      "output_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_outputs\\n50000_rep5",
+      "seed": 20261145
+    }
+  ],
+  "report_dir": "C:\\Users\\tejas\\Desktop\\MPC\\results\\run_20261130_171649_397270\\party_reports",
+  "max_degree": 32,
+  "node_fraction": 0.2,
+  "mode": "shuffle",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "logical_cpus": 12,
+    "python": "3.12.10"
+  }
+}

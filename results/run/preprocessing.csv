@@ -1,0 +1,4 @@
+party,seed_setup_seconds,bytes_sent,bytes_received,messages_sent,messages_received,protocol_messages_sent,protocol_messages_received,protocol_payload_bytes_sent,protocol_payload_bytes_received,control_bytes_sent,control_bytes_received
+1,0.004585799993947148,80,80,2,2,0,0,0,0,80,80
+2,0.005892499990295619,80,80,2,2,0,0,0,0,80,80
+3,0.011295099975541234,80,80,2,2,0,0,0,0,80,80

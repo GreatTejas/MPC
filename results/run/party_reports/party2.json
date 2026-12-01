@@ -1,0 +1,857 @@
+{
+  "party": 2,
+  "python": "3.12.10",
+  "seed_setup_seconds": 0.005892499990295619,
+  "preprocessing_communication": {
+    "bytes_sent": 80,
+    "bytes_received": 80,
+    "messages_sent": 2,
+    "messages_received": 2,
+    "protocol_messages_sent": 0,
+    "protocol_messages_received": 0,
+    "protocol_payload_bytes_sent": 0,
+    "protocol_payload_bytes_received": 0,
+    "control_bytes_sent": 80,
+    "control_bytes_received": 80
+  },
+  "cases": [
+    {
+      "case_id": "n10000_rep1",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.0625,
+          "end_to_end_seconds": 0.08727950000320561,
+          "profile": {
+            "permutation_seconds": 0.019990300002973527,
+            "masking_seconds": 0.054772800009232014,
+            "permutation_apply_seconds": 0.0017402000084985048,
+            "xor_seconds": 0.00019719998817890882
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.09375,
+          "end_to_end_seconds": 0.1034988000174053,
+          "profile": {
+            "permutation_seconds": 0.02211599997826852,
+            "masking_seconds": 0.048400300001958385,
+            "permutation_apply_seconds": 0.0011140000133309513,
+            "xor_seconds": 0.0012267999991308898
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n10000_rep2",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.078125,
+          "end_to_end_seconds": 0.09470350001356564,
+          "profile": {
+            "permutation_seconds": 0.02351910001016222,
+            "masking_seconds": 0.06340350001119077,
+            "permutation_apply_seconds": 0.0039991000085137784,
+            "xor_seconds": 0.00023689999943599105
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.09375,
+          "end_to_end_seconds": 0.11114449999877252,
+          "profile": {
+            "permutation_seconds": 0.028317499993136153,
+            "masking_seconds": 0.058067899983143434,
+            "permutation_apply_seconds": 0.0007207000162452459,
+            "xor_seconds": 0.0005513000069186091
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n10000_rep3",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.109375,
+          "end_to_end_seconds": 0.12217259997851215,
+          "profile": {
+            "permutation_seconds": 0.03481649997411296,
+            "masking_seconds": 0.08182530000340194,
+            "permutation_apply_seconds": 0.0023196999973151833,
+            "xor_seconds": 0.0002500999835319817
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.0625,
+          "end_to_end_seconds": 0.10529180002049543,
+          "profile": {
+            "permutation_seconds": 0.01938220000010915,
+            "masking_seconds": 0.06266529997810721,
+            "permutation_apply_seconds": 0.0008344999805558473,
+            "xor_seconds": 0.0006880999717395753
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n10000_rep4",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.09375,
+          "end_to_end_seconds": 0.10443659999873489,
+          "profile": {
+            "permutation_seconds": 0.024772999982815236,
+            "masking_seconds": 0.07232519998797216,
+            "permutation_apply_seconds": 0.0030067999905440956,
+            "xor_seconds": 0.00022129996796138585
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.078125,
+          "end_to_end_seconds": 0.11257360002491623,
+          "profile": {
+            "permutation_seconds": 0.025753699999768287,
+            "masking_seconds": 0.07002439998905174,
+            "permutation_apply_seconds": 0.0006223999953363091,
+            "xor_seconds": 0.0008363999950233847
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n10000_rep5",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.09375,
+          "end_to_end_seconds": 0.12769190000835806,
+          "profile": {
+            "permutation_seconds": 0.02846630002022721,
+            "masking_seconds": 0.08390949998283759,
+            "permutation_apply_seconds": 0.002812799997627735,
+            "xor_seconds": 0.0002660000172909349
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 240000,
+          "compute_seconds": 0.078125,
+          "end_to_end_seconds": 0.10554129999945872,
+          "profile": {
+            "permutation_seconds": 0.03588169999420643,
+            "masking_seconds": 0.05647709997720085,
+            "permutation_apply_seconds": 0.00044860001071356237,
+            "xor_seconds": 0.0006985999934840947
+          },
+          "communication": {
+            "bytes_sent": 240025,
+            "bytes_received": 240026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 240000,
+            "protocol_payload_bytes_received": 240000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n25000_rep1",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.265625,
+          "end_to_end_seconds": 0.27153549998183735,
+          "profile": {
+            "permutation_seconds": 0.07818529999349266,
+            "masking_seconds": 0.17967630000202917,
+            "permutation_apply_seconds": 0.007827499997802079,
+            "xor_seconds": 0.0007162999536376446
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.21875,
+          "end_to_end_seconds": 0.2580317000101786,
+          "profile": {
+            "permutation_seconds": 0.07265730001381598,
+            "masking_seconds": 0.15121670000371523,
+            "permutation_apply_seconds": 0.002085799991618842,
+            "xor_seconds": 0.0018964000046253204
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n25000_rep2",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.203125,
+          "end_to_end_seconds": 0.25804330001119524,
+          "profile": {
+            "permutation_seconds": 0.06701100000645965,
+            "masking_seconds": 0.15870470000663772,
+            "permutation_apply_seconds": 0.005282400001306087,
+            "xor_seconds": 0.00047070003347471356
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.234375,
+          "end_to_end_seconds": 0.2440459999779705,
+          "profile": {
+            "permutation_seconds": 0.07719910002197139,
+            "masking_seconds": 0.13658280001254752,
+            "permutation_apply_seconds": 0.001940299989655614,
+            "xor_seconds": 0.0017840000218711793
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n25000_rep3",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.25,
+          "end_to_end_seconds": 0.24748530000215396,
+          "profile": {
+            "permutation_seconds": 0.05636009998852387,
+            "masking_seconds": 0.17067790002329275,
+            "permutation_apply_seconds": 0.005952199979219586,
+            "xor_seconds": 0.0007363999902736396
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.203125,
+          "end_to_end_seconds": 0.2456555999815464,
+          "profile": {
+            "permutation_seconds": 0.07053599998471327,
+            "masking_seconds": 0.13752019999083132,
+            "permutation_apply_seconds": 0.0020824999955948442,
+            "xor_seconds": 0.0021283999958541244
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n25000_rep4",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.25,
+          "end_to_end_seconds": 0.24564160002046265,
+          "profile": {
+            "permutation_seconds": 0.06387630003155209,
+            "masking_seconds": 0.1710911999689415,
+            "permutation_apply_seconds": 0.0052872000087518245,
+            "xor_seconds": 0.0005113999941386282
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.203125,
+          "end_to_end_seconds": 0.2609249000088312,
+          "profile": {
+            "permutation_seconds": 0.08279939999920316,
+            "masking_seconds": 0.14700399999856018,
+            "permutation_apply_seconds": 0.0013381000026129186,
+            "xor_seconds": 0.0014829000283498317
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n25000_rep5",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.21875,
+          "end_to_end_seconds": 0.25302460000966676,
+          "profile": {
+            "permutation_seconds": 0.06873790000099689,
+            "masking_seconds": 0.17112849999102764,
+            "permutation_apply_seconds": 0.006478299968875945,
+            "xor_seconds": 0.0006123000348452479
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 600000,
+          "compute_seconds": 0.203125,
+          "end_to_end_seconds": 0.25231079998775385,
+          "profile": {
+            "permutation_seconds": 0.06482190001406707,
+            "masking_seconds": 0.13188840000657365,
+            "permutation_apply_seconds": 0.0018265999970026314,
+            "xor_seconds": 0.002118400007020682
+          },
+          "communication": {
+            "bytes_sent": 600025,
+            "bytes_received": 600026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 600000,
+            "protocol_payload_bytes_received": 600000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n50000_rep1",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.546875,
+          "end_to_end_seconds": 0.6179001000127755,
+          "profile": {
+            "permutation_seconds": 0.2340445999871008,
+            "masking_seconds": 0.3562038000090979,
+            "permutation_apply_seconds": 0.01538200001232326,
+            "xor_seconds": 0.0015558999730274081
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.375,
+          "end_to_end_seconds": 0.4925199999997858,
+          "profile": {
+            "permutation_seconds": 0.1640039999911096,
+            "masking_seconds": 0.2464003000059165,
+            "permutation_apply_seconds": 0.002384499995969236,
+            "xor_seconds": 0.0038358000165317208
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n50000_rep2",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.5,
+          "end_to_end_seconds": 0.5419443999999203,
+          "profile": {
+            "permutation_seconds": 0.17518639998161234,
+            "masking_seconds": 0.33976780000375584,
+            "permutation_apply_seconds": 0.013759299996308982,
+            "xor_seconds": 0.002241999958641827
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.421875,
+          "end_to_end_seconds": 0.5462174999993294,
+          "profile": {
+            "permutation_seconds": 0.16952049999963492,
+            "masking_seconds": 0.3038988999905996,
+            "permutation_apply_seconds": 0.004175400012172759,
+            "xor_seconds": 0.0051698999595828354
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n50000_rep3",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.46875,
+          "end_to_end_seconds": 0.5399799000006169,
+          "profile": {
+            "permutation_seconds": 0.15743190003558993,
+            "masking_seconds": 0.34478900002432056,
+            "permutation_apply_seconds": 0.015075699979206547,
+            "xor_seconds": 0.0015952999820001423
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.40625,
+          "end_to_end_seconds": 0.5180275000166148,
+          "profile": {
+            "permutation_seconds": 0.1605268999992404,
+            "masking_seconds": 0.2518123000045307,
+            "permutation_apply_seconds": 0.003344900003867224,
+            "xor_seconds": 0.004510899976594374
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n50000_rep4",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.515625,
+          "end_to_end_seconds": 0.5241167999920435,
+          "profile": {
+            "permutation_seconds": 0.17016829998465255,
+            "masking_seconds": 0.3236977999913506,
+            "permutation_apply_seconds": 0.01171049996628426,
+            "xor_seconds": 0.001543899968964979
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.359375,
+          "end_to_end_seconds": 0.4870830999861937,
+          "profile": {
+            "permutation_seconds": 0.1345193000161089,
+            "masking_seconds": 0.2352270999981556,
+            "permutation_apply_seconds": 0.0038850000128149986,
+            "xor_seconds": 0.0055973000125959516
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    },
+    {
+      "case_id": "n50000_rep5",
+      "protocols": {
+        "shuffle_3r6m": {
+          "rounds": 3,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.40625,
+          "end_to_end_seconds": 0.5221826999913901,
+          "profile": {
+            "permutation_seconds": 0.12839370002620853,
+            "masking_seconds": 0.33427520003169775,
+            "permutation_apply_seconds": 0.013539200008381158,
+            "xor_seconds": 0.0013132999883964658
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        },
+        "shuffle_2r4m": {
+          "rounds": 2,
+          "messages_sent": 2,
+          "payload_bytes_sent": 1200000,
+          "compute_seconds": 0.421875,
+          "end_to_end_seconds": 0.4837075999821536,
+          "profile": {
+            "permutation_seconds": 0.1655249999894295,
+            "masking_seconds": 0.2567694000026677,
+            "permutation_apply_seconds": 0.004555300023639575,
+            "xor_seconds": 0.003971400001319125
+          },
+          "communication": {
+            "bytes_sent": 1200025,
+            "bytes_received": 1200026,
+            "messages_sent": 3,
+            "messages_received": 3,
+            "protocol_messages_sent": 2,
+            "protocol_messages_received": 2,
+            "protocol_payload_bytes_sent": 1200000,
+            "protocol_payload_bytes_received": 1200000,
+            "control_bytes_sent": 9,
+            "control_bytes_received": 10
+          }
+        }
+      }
+    }
+  ],
+  "total_communication": {
+    "bytes_sent": 20400839,
+    "bytes_received": 20400869,
+    "messages_sent": 93,
+    "messages_received": 93,
+    "protocol_messages_sent": 60,
+    "protocol_messages_received": 60,
+    "protocol_payload_bytes_sent": 20400000,
+    "protocol_payload_bytes_received": 20400000,
+    "control_bytes_sent": 359,
+    "control_bytes_received": 389
+  },
+  "execution_seconds": 8.89060550002614
+}
